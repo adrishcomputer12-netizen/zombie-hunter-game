@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#070304">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Zombie Hunt</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fog" aria-hidden="true"></canvas>
+<div id="vignette" aria-hidden="true"></div>
+<div id="flash" aria-hidden="true"></div>
+<div id="net" class="net hidden" role="status"></div>
+<main id="screen" class="screen"></main>
+<aside id="chat" class="chat hidden" aria-label="Table talk">
+  <header><b>TABLE TALK</b><button id="chat-close" aria-label="Close">&times;</button></header>
+  <div id="chat-log"></div>
+  <form id="chat-form" autocomplete="off">
+    <select id="chat-to" aria-label="Send to"></select>
+    <input id="chat-input" maxlength="140" placeholder="Say something…" enterkeyhint="send">
+    <button type="submit">Send</button>
+  </form>
+</aside>
+<div id="modal" class="modal hidden"></div>
+<div id="toast" class="toast hidden"></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

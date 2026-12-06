@@ -1,0 +1,11 @@
+{
+  "name": "zombie-hunt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multiplayer survival card game server and client",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo no tests"
+  },
+  "engines": { "node": ">=18" }
+}
